@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "ai.doppelgangers.app",
+    "sha256_cert_fingerprints":
+    ["48:81:35:20:1A:EA:AB:9F:3C:F2:A2:9C:90:62:09:27:78:49:58:1B:69:04:E2:B7:46:D1:BF:37:72:5D:93:33"]
+  }
+}]

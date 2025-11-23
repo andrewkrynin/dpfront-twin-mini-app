@@ -1,0 +1,76 @@
+@import '@dpfront/ui-system/styles';
+
+/* Universal box-sizing reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Base HTML styling with improved mobile support */
+html {
+  /* Text size adjustment for mobile browsers */
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+
+  /* Mobile touch optimizations */
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+/* Body styling consolidated */
+body {
+  /* Selective user selection (improved accessibility) */
+  -webkit-user-select: text;
+  -moz-user-select: text;
+  -ms-user-select: text;
+  user-select: text;
+}
+
+/* Disable selection for interactive elements only */
+button,
+[role='button'],
+input[type='button'],
+input[type='submit'],
+input[type='reset'] {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Enhanced Safari iOS backdrop support */
+@supports (-webkit-backdrop-filter: blur(10px)) {
+  d html {
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+}
+
+/* Mobile-specific optimizations */
+@media screen and (max-width: 768px) {
+  html {
+    /* Enhanced touch scrolling */
+    -webkit-overflow-scrolling: touch;
+
+    /* Improved viewport stability */
+    height: 100%;
+    height: 100vh;
+    height: 100dvh; /* Dynamic viewport height for modern browsers */
+  }
+
+  body {
+    /* Prevent overscroll bounce on iOS */
+    overscroll-behavior: none;
+    -webkit-overscroll-behavior: none;
+  }
+}
+
+/* High contrast and reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    transition: none;
+  }
+}

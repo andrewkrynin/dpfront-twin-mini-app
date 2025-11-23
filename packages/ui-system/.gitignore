@@ -1,0 +1,7 @@
+# Compiled files
+src/**/*.js
+src/**/*.d.ts
+src/**/*.js.map
+
+# Build output
+dist/

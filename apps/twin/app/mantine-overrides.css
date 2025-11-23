@@ -1,0 +1,65 @@
+/* Mantine CSS Variables Override */
+/* This file ensures Mantine respects our dark theme */
+
+@layer mantine {
+	/* Prevent Mantine from overriding our theme variables */
+	:root {
+		/* Use our existing CSS variables */
+		--mantine-color-white: var(--background);
+		--mantine-color-black: var(--foreground);
+	}
+
+	.dark {
+		/* Ensure dark mode uses correct colors */
+		--mantine-color-white: var(--background);
+		--mantine-color-black: var(--foreground);
+	}
+
+	/* Override Mantine's default colors to use our theme */
+	.mantine-Paper-root,
+	.mantine-Modal-root,
+	.mantine-Drawer-root,
+	.mantine-Popover-dropdown {
+		color: hsl(var(--foreground));
+		background-color: hsl(var(--background));
+	}
+
+	/* Dark mode specific overrides */
+	.dark .mantine-Paper-root,
+	.dark .mantine-Modal-root,
+	.dark .mantine-Drawer-root,
+	.dark .mantine-Popover-dropdown {
+		color: hsl(var(--foreground));
+		background-color: hsl(var(--background));
+		border-color: hsl(var(--border));
+	}
+
+	/* Slider component overrides */
+	.dark .mantine-Slider-root {
+		--slider-color: var(--primary);
+	}
+
+	.dark .mantine-Slider-track {
+		background-color: hsl(var(--muted));
+	}
+
+	.dark .mantine-Slider-bar {
+		background-color: hsl(var(--primary));
+	}
+
+	.dark .mantine-Slider-thumb {
+		background-color: hsl(var(--primary));
+		border-color: hsl(var(--primary));
+	}
+
+	/* Input components */
+	.dark .mantine-Input-input {
+		color: hsl(var(--foreground));
+		background-color: hsl(var(--background));
+		border-color: hsl(var(--border));
+	}
+
+	.dark .mantine-Input-input::placeholder {
+		color: hsl(var(--muted-foreground));
+	}
+}

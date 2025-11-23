@@ -1,0 +1,13 @@
+{
+  "name": "@dpfront/typescript-config",
+  "version": "0.0.0",
+  "private": true,
+  "license": "PROPRIETARY",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "format": "prettier --write \"**/*.{ts,tsx,md,json,css,scss,js,jsx}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,md,json,css,scss,js,jsx}\""
+  }
+}

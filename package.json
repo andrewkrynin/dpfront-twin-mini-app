@@ -1,0 +1,59 @@
+{
+	"name": "dpfront",
+	"version": "0.0.1",
+	"private": true,
+	"scripts": {
+		"build": "turbo build",
+		"dev": "turbo dev",
+		"lint": "turbo lint",
+		"format": "prettier --write \"**/*.{ts,tsx,md,json,css,scss,js,jsx}\"",
+		"format:check": "prettier --check \"**/*.{ts,tsx,md,json,css,scss,js,jsx}\"",
+		"biome:check": "exec biome check --write",
+		"biome:format:twin": "pnpm biome:check apps/twin"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.5",
+		"@dpfront/eslint-config": "workspace:*",
+		"@dpfront/typescript-config": "workspace:*",
+		"@trivago/prettier-plugin-sort-imports": "^4.3.0",
+		"@types/js-cookie": "^3.0.6",
+		"@types/node": "^20.19.10",
+		"@typescript-eslint/eslint-plugin": "^8.24.1",
+		"@typescript-eslint/parser": "^8.24.1",
+		"eslint": "^9.20.1",
+		"eslint-config-next": "^15.5.0",
+		"eslint-plugin-unused-imports": "^4.2.0",
+		"knip": "^5.62.0",
+		"madge": "^8.0.0",
+		"pino-pretty": "^13.1.1",
+		"prettier": "^3.6.2",
+		"sloc": "^0.3.2",
+		"turbo": "^2.5.5",
+		"typescript": "5.7.3"
+	},
+	"packageManager": "pnpm@10.4.1",
+	"engines": {
+		"node": ">=20"
+	},
+	"dependencies": {
+		"@reown/appkit": "^1.7.19",
+		"@reown/appkit-adapter-wagmi": "^1.7.19",
+		"@stripe/stripe-js": "^7.8.0",
+		"@tailwindcss/vite": "^4.1.12",
+		"@tanstack/react-query": "^5.85.0",
+		"@vitejs/plugin-react": "^5.0.0",
+		"axios": "^1.11.0",
+		"date-fns": "^4.1.0",
+		"dpfront": "link:",
+		"js-cookie": "^3.0.5",
+		"react-range": "^1.10.0",
+		"react-scan": "^0.4.3",
+		"sonner": "^1.7.4",
+		"stripe": "^18.4.0",
+		"tailwindcss": "^4.0.8",
+		"tailwindcss-animate": "^1.0.7",
+		"viem": "^2.33.3",
+		"wagmi": "^2.16.3",
+		"zod": "^4.0.17"
+	}
+}

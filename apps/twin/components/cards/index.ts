@@ -1,0 +1,1 @@
+export { DoppelgangerCard } from './DoppelgangerCard';

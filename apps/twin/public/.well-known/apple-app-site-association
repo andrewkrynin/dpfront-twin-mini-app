@@ -1,0 +1,19 @@
+{
+	"applinks": {
+		"apps": [],
+		"details": [
+			{
+				"appIDs": ["33HLDUNGZZ.ai.doppelgangers.app"],
+				"paths": ["*"],
+				"components": [
+					{
+						"/": "/*"
+					}
+				]
+			}
+		]
+	},
+	"webcredentials": {
+		"apps": ["33HLDUNGZZ.ai.doppelgangers.app"]
+	}
+}
